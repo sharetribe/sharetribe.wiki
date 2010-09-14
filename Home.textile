@@ -12,6 +12,8 @@ NOTE: these installations are very vague at the moment. If you try installing an
 
 h3. Contribute to development
 
+If you want to see what is currently being done by the core development team, you can take a look at the "Pivotal Tracker":http://www.pivotaltracker.com/projects/76849
+
 # install git: "instructions":http://book.git-scm.com/2_installing_git.html
 # if you are a collaborator, see [[Collaborator guide]] otherwise fork the project.
 # check git instructions if needed from: "learn.github.com":http://learn.github.com/
