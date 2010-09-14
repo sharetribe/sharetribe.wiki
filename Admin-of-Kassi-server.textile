@@ -29,6 +29,25 @@ or in two phases:
 @p = Person.find_by_id("the_guid_the_targer_person")@
 @p.destroy@
 
+NOTE: This does not remove the person from ASI database. If you need to remove it from there too, you need to do the similar thing in ASI console.
+
+h4. Modify (or delete) a listing
+
+@a = Listing.find_by_title("title_of the_listing")@
+
+or you can use find_by any attribute you want:
+
+@a = Listing.find_by_id(id_of_the_listing)@
+
+@a.title = "new title"@
+@a.content = "new contact"@
+@a.save@ (to store the changes in the database)
+
+To delete a listing, use find in a similar way and then:
+
+@a.destroy@
+
+
 
 
 
