@@ -9,3 +9,5 @@ make changes to code as normal
 
 svn status = git status
 svn commit -m "commit message" = git commit -a  -m "commit message"
+
+*Note: this workflow ignores many potentially good features of git, but it should be easy to grasp and keep on working as with svn*
