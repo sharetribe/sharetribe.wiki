@@ -6,7 +6,7 @@ h3. Installation instructions
 # @cp config/database.example.yml config/database.yml@
 # edit details according to your database to database.yml
 #  @cp config/config.example.yml config/config.yml@
-# edit details according to your system configuration to cofig.yml
+# edit details according to your system configuration to config.yml
 
 h3. Contribute to development
 
