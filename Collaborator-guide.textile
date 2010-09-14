@@ -1,6 +1,6 @@
 If you are a collaborator in this github project, you can follow these instructions.
 
-h4. SVN-like simple workflow (to get started)
+h4. Workflow instructions
 
 First generate public key and set it in github (instructions for mac: http://help.github.com/mac-key-setup/)
 
