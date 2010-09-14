@@ -7,3 +7,7 @@ h3. Installation instructions
 # edit details according to your database to database.yml
 # cp config/config.example.yml config/config.yml
 # edit details according to your system configuration to cofig.yml
+
+h3. Contribute to development
+
+# install git: "instructions":http://book.git-scm.com/2_installing_git.html
