@@ -2,6 +2,8 @@ Welcome to the Kassi wiki!
 
 h3. Installation instructions
 
+NOTE: these installations are very vague at the moment. If you try installing and encounter problems, please report them for example in "Issues":http://github.com/sizzlelab/kassi/issues. And if you notice some steps missing, please edit the wiki and add them. We also try to keep enhancing the level of the documentation.
+
 # get the code
 # @cp config/database.example.yml config/database.yml@
 # edit details according to your database to database.yml
