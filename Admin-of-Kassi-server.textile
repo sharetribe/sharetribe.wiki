@@ -8,5 +8,28 @@ h2. Managing Kassi with Rails console
 
 In Rails console, most of the needed management tasks can be made but it is not the most user friendly environment.. :/
 
+h3. Start the console
+
+@script/console@ (or @rails console@ in Rails3)
+
+It starts in development environment by default. To start in production environment (to make changes to production database etc.) use
+
+@script/console production  (or @rails console production@ in Rails3)
+
+h3. Run commands as ruby code
+
+Most of the stuff that you could write in ruby code (in the controllers for example) works in the console.
+
+h4. Delete a specific user
+
+@Person.find_by_id("the_guid_the_targer_person").destroy@
+
+or in two phases:
+
+@p = Person.find_by_id("the_guid_the_targer_person")@
+@p.destroy@
+
+
+
 
  
