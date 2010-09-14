@@ -2,7 +2,7 @@ If you are a collaborator in this github project, you can follow these instructi
 
 h4. SVN-like simple workflow (to get started)
 
-svn checkout = git clone git@github.com:sizzlelab/Kassi.git kassi
+svn checkout = git clone git@github.com:sizzlelab/kassi.git
 svn update = git pull
 
 make changes to code as normal
