@@ -1,1 +1,9 @@
 Welcome to the Kassi wiki!
+
+h3. Installation instructions
+
+# get the code
+# cp config/database.example.yml config/database.yml
+# edit details according to your database to database.yml
+# cp config/config.example.yml config/config.yml
+# edit details according to your system configuration to cofig.yml
