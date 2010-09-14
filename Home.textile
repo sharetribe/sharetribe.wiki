@@ -13,4 +13,6 @@ h3. Contribute to development
 # install git: "instructions":http://book.git-scm.com/2_installing_git.html
 # if you are a collaborator: git clone git@github.com:sizzlelab/Kassi.git otherwise fork the project.
 # check git instructions if needed from: "learn.github.com":http://learn.github.com/
-# if you are a collaborator, you can push directly, otherwise make a pull request.
+# commiting changes
+** if you are a collaborator, you can push directly, if you set the ssh-key on your profile
+** otherwise make a pull request.
