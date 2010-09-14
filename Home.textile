@@ -10,6 +10,10 @@ NOTE: these installations are very vague at the moment. If you try installing an
 #  @cp config/config.example.yml config/config.yml@
 # edit details according to your system configuration to config.yml
 
+h3. Administering the installed Kassi server
+
+Most of the management operations need to be done in the Rails console.[[Admin of kassi server]] page contains some help for that.
+
 h3. Contribute to development
 
 If you want to see what is currently being done by the core development team, you can take a look at the "Pivotal Tracker":http://www.pivotaltracker.com/projects/76849
