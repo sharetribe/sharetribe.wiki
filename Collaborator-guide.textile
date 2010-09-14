@@ -1,0 +1,11 @@
+If you are a collaborator in this github project, you can follow these instructions.
+
+h4. SVN-like simple workflow (to get started)
+
+svn checkout = git clone git@github.com:sizzlelab/Kassi.git kassi
+svn update = git pull
+
+make changes to code as normal
+
+svn status = git status
+svn commit -m "commit message" = git commit -a  -m "commit message"
