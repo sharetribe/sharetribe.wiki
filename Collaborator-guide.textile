@@ -2,15 +2,8 @@ If you are a collaborator in this github project, you can follow these instructi
 
 h4. SVN-like simple workflow (to get started)
 
-Generate public key (instructions for mac: http://help.github.com/mac-key-setup/)
+First generate public key and set it in github (instructions for mac: http://help.github.com/mac-key-setup/)
 
-svn checkout = git clone git@github.com:sizzlelab/kassi.git
-svn update = git pull
+Then clone the repository: git clone git@github.com:sizzlelab/kassi.git
 
-make changes to code as normal
-
-svn status = git status
-svn commit -m "commit message" = git commit -a  -m "commit message"   (this commits to your local repo only)
-to actually put your commits to the original github repo use: git push
-
-*Note: this workflow ignores many potentially good features of git, but it should be easy to grasp and keep on working as with svn*
+For the workflow with branches you can take a look at "this guide":http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html but no need to stress about "squashing". Just rebase the commits from your dev branch to the main branch and push.
