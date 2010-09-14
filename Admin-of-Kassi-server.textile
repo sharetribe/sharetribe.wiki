@@ -47,6 +47,11 @@ To delete a listing, use find in a similar way and then:
 
 @a.destroy@
 
+h4. Other modifications
+
+The basic principle is the same. You have all the ActiveRecord classes available. Just use the finders to select the objects you want and then you can call any methods that they have. Just remember that after changing values of attributes, you have to call save, before the changes are stored in the database. The method destroy removes the object from the database immediately.
+
+The rails guide about active record finders can be useful: http://guides.rubyonrails.org/active_record_querying.html
 
 
 
