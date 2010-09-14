@@ -12,7 +12,7 @@ NOTE: these installation instructionss are very vague at the moment. If you try 
 
 For the kassi2-branch (Rails3 version of Kassi)
 
-# Install sphinx Install Sphinx. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html
+# Install Sphinx. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html
 # use @bundle install@ to install required gems
 
 h3. Administering the installed Kassi server
