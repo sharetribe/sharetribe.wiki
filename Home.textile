@@ -7,9 +7,10 @@ NOTE: these installation instructionss are very vague at the moment. If you try 
 # Make sure you have access to some ASI server. Kassi needs an ASI server to work. You can "install ASI yourself":http://wiki.github.com/sizzlelab/asi/asi-installation-guide or also temporarily use the test server of OtaSizzle project located in Finland. (you can message "gnomet":http://github.com/gnomet if you need more info about this option)
 # get the code (git clone is probably easiest way: @git clone git://github.com/sizzlelab/kassi.git@)
 # @cp config/database.example.yml config/database.yml@
+# You need to have a database available for Kassi. And a user that has access to it. (if you are going to do development you should have separate databases for development and testing also)
 # edit details according to your database to database.yml
 #  @cp config/config.example.yml config/config.yml@
-# edit details according to your system configuration to config.yml
+# edit details according to your system configuration to config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
 
 For the kassi2-branch (Rails3 version of Kassi)
 
