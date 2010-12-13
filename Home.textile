@@ -13,6 +13,7 @@ NOTE: these installation instructionss are very vague at the moment. If you try 
 # edit details according to your system configuration to config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
 # Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
 # Install Sphinx. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html
+# Install "Imagemagick":http://www.imagemagick.org 
 # use @bundle install@ to install required gems
 # run sphinx index @rake RAILS_ENV=production thinking_sphinx:index@
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
