@@ -20,7 +20,7 @@ Before you begin, you should have "Ruby, RubyGems and Rails 3":http://rubyonrail
 # Edit details according to your system configuration to config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
 # Install Sphinx. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html
 # Install "Imagemagick":http://www.imagemagick.org
-# Install "Memcahed":http://memcached.org/ (You can run Kassi without it, but caching makes it faster)
+# Install "Memcahed":http://memcached.org/ (You can safely skip this for devlopment environment, if your tired at installing stuff at this point.. :) For production use Kassi it is recommended as it makes it faster.)
 # You may have more success installing the mysql gem manually at this point, particularly on Mac OS X 10.6
  @gem install mysql@
 or on Mac OS X 
