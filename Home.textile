@@ -25,10 +25,10 @@ or on Mac OS X
  @env ARCHFLAGS="-arch x86_64" gem install mysql -- --with-mysql-config=/usr/local/mysql/bin/mysql_config@
 (you will need to make sure that the path to mysql_config is correct)
 # use @bundle install@ to install required gems
-# Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
+# (In the following 3 commands, leave out the @RAILS_ENV=production@ part if you want to get Kassi running in development mode.) Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
 # run sphinx index @rake RAILS_ENV=production thinking_sphinx:index@
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
-# Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/
+# Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/, but the simpliest way is to use command @rails server@ which will start it on Mongrel, that is good option for development use. 
 
 h4. Tips for different platforms and OS
 
