@@ -8,8 +8,8 @@ NOTE: these installation instructionss are very vague at the moment. If you try 
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sizzlelab/kassi.git@)
 #  @cp config/database.example.yml config/database.yml@
 # You need to have a database available for Kassi. And a user that has access to it. _If you are using MySQL, please note that Mac OS X 10.6 requires a 64-bit version of MySQL._ (If you are going to do development you should have separate databases for development and testing also).
-* You can download MySQL from here: http://dev.mysql.com/downloads/mysql/
-* These commands can help you in the making of the users and databases:
+  * You can download MySQL from here: http://dev.mysql.com/downloads/mysql/
+  * These commands can help you in the making of the users and databases:
 # Edit details according to your database to database.yml (if you are not going to develop Kassi, it's enough to fill in the production database)
 #  @cp config/config.example.yml config/config.yml@
 # Edit details according to your system configuration to config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
