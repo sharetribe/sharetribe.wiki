@@ -4,12 +4,12 @@ h3. Installation instructions
 
 NOTE: these installation instructionss are very vague at the moment. If you try installing and encounter problems, please report them for example in "Issues":http://github.com/sizzlelab/kassi/issues. And if you notice some steps missing, please edit the wiki and add them. We also try to keep enhancing the level of the documentation.
 
-Below the installation there is space for OS-specific tips, so if you have problems, check there, and if you get your problem solved, add instructions to the tips section.
+Below the installation instructions there is space for OS-specific tips, so if you have problems, check there, and if you get your problem solved, add instructions to the tips section.
 
 # Make sure you have access to some ASI server. Kassi needs an ASI server to work. You can "install ASI yourself":http://wiki.github.com/sizzlelab/asi/asi-installation-guide or also temporarily use the test server of OtaSizzle project located in Finland. (you can message "gnomet":http://github.com/gnomet if you need more info about this option)
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sizzlelab/kassi.git@)
 #  @cp config/database.example.yml config/database.yml@
-# You need to have a database available for Kassi. And a user that has access to it. _If you are using MySQL, please note that Mac OS X 10.6 requires a 64-bit version of MySQL._ (If you are going to do development you should have separate databases for development and testing also).
+# You need to have a database available for Kassi. And a user that has access to it. (If you are going to do development you should have separate databases for development and testing also).
 ** You can "download MySQL from here.":http://dev.mysql.com/downloads/mysql/
 ** "These commands":https://gist.github.com/804314 can help you in the making of the needed user and databases:
 # Edit details according to your database to database.yml (if you are not going to develop Kassi, it's enough to fill in the production database)
@@ -30,6 +30,15 @@ or on Mac OS X
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
 # Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/
 
+h4. Tips for different platforms and OS
+
+h5. Windows
+
+* Note that the installation instructions are written for *nix-based systems so you need to change the commands a little to make them work in windows (e.g. @cp@ becomes @copy@ in windows)
+
+h5. Mac Os X
+
+*  If you are using MySQL, please note that Mac OS X 10.6 requires a 64-bit version of MySQL.
 
 h3. Administering the installed Kassi server
 
