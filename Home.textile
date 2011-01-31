@@ -6,6 +6,8 @@ NOTE: these installation instructionss are very vague at the moment. If you try 
 
 Below the installation instructions there is space for OS-specific tips, so if you have problems, check there, and if you get your problem solved, add instructions to the tips section.
 
+Before you begin, you should have "Ruby, RubyGems and Rails 3":http://rubyonrails.org/download and "Git":http://help.github.com/git-installation-redirect installed.
+
 # Make sure you have access to some ASI server. Kassi needs an ASI server to work. You can "install ASI yourself":http://wiki.github.com/sizzlelab/asi/asi-installation-guide or also temporarily use the test server of OtaSizzle project located in Finland. (you can message "gnomet":http://github.com/gnomet if you need more info about this option)
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sizzlelab/kassi.git@)
 #  @cp config/database.example.yml config/database.yml@
