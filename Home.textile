@@ -23,7 +23,7 @@ Below the installation instructions there is space for OS-specific tips, so if y
 # Install "Memcahed":http://memcached.org/ (You can safely skip this for devlopment environment, if your tired at installing stuff at this point.. :) For production use Kassi it is recommended as it makes it faster.)
 # You may have more success installing the mysql gem manually at this point, particularly on Mac OS X 10.6 (see tips below)
  @gem install mysql@
-# use @bundle install@ to install required gems
+# run @bundle install@ in the project root directory (kassi) to install required gems
 # (In the following 3 commands, leave out the @RAILS_ENV=production@ part if you want to get Kassi running in development mode.) Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
 # run sphinx index @rake RAILS_ENV=production thinking_sphinx:index@
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
