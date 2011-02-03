@@ -18,7 +18,7 @@ Below the installation instructions there is space for OS-specific tips, so if y
 ** Probably you only need to change the passwords to the same that you used when creating the databases.
 #  @cp config/config.example.yml config/config.yml@
 # Edit details according to your system configuration to config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
-# Install Sphinx. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html
+# Install Sphinx. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html (no need to start it yet. You can try running @searchd@ command, but it should fail at this point complaining about missing config)
 # Install "Imagemagick":http://www.imagemagick.org
 # Install "Memcahed":http://memcached.org/ (You can safely skip this for devlopment environment, if your tired at installing stuff at this point.. :) For production use Kassi it is recommended as it makes it faster.)
 # You may have more success installing the mysql gem manually at this point, particularly on Mac OS X 10.6 (see tips below)
