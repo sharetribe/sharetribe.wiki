@@ -58,6 +58,6 @@ If you want to see what is currently being done by the core development team, yo
 # install git: "instructions":http://book.git-scm.com/2_installing_git.html
 # if you are a collaborator, see [[Collaborator guide]] otherwise fork the project.
 # check git instructions if needed from: "learn.github.com":http://learn.github.com/
-# commiting changes with informative english commit message that explains the changes you've made.
+# commiting changes with informative english commit message that explains the changes you've made. "This article":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html gives nice example of how to format commit comments.
 ** if you are a collaborator, you can push directly, if you set the ssh-key on your profile
 ** otherwise make a push to your own forked repository and if you thing that the commit would be useful for the main Kassi branch, please make a pull request by clicking the "Pull request" button in your project or on the page of your commit. "This github guide":http://help.github.com/forking/ explains forking nicely.
