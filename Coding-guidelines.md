@@ -2,7 +2,7 @@
 
 Kassi is built with Ruby on Rails. Below there is a general code overview. It's mainly written for people not yet familiar with Rails. For others it tells about how we're using Rails. 
 
-Code Overview
+## Code Overview
 
 * Rails in general
   * Coder-friendly framework
@@ -120,3 +120,39 @@ Code Overview
   * Github has good guides for practical use cases:
   * Forking and keeping up-to-date with upstream project: http://help.github.com/forking/
   * Sending a pull request (to adimns or to other group) when you finsihed some useful feature: http://help.github.com/pull-requests/
+
+## Testing in practice
+
+To run all the spec tests and the feature tests you need two commands
+    rake spec
+    cucumber --tags ~@pending
+
+### Rspec tests
+
+In addition to running all the spec tests with
+    rake spec
+you can also run a single file with for example
+    rspec ./spec/helpers/locations_helper_spec.rb
+or even a single tests inside a file by pointing it with the line number:
+    rspec ./spec/helpers/locations_helper_spec.rb:23
+That makes it faster to test a single feature that you are changing. However, it's good practice to run the whole test set before sending your code for other people to use (or to develop on).
+
+### Cucumber tests (feature tests)
+
+In addition to running all the spec tests with
+    cucumber
+You can limit or select the tests with tags, for example exclude the tests that are marked as pending
+    cucumber --tags ~@pending
+Or you can run single file of tests with
+    cucumber features/listings/user_creates_a_new_listing.feature
+or even use a line number to select only a single test:
+    cucumber features/listings/user_edits_his_own_listing.feature:33
+
+Cucumber tests use Cabybara and selenium to test the actions in actual browser window (Firefox by default).
+
+
+ 
+
+
+
+
