@@ -1,8 +1,8 @@
 **This page contains some advice and guidelines about the Kassi development. Please check this page before starting Kassi development.**
 
-Kassi is built with Ruby on Rails. Below there is a general code overview. It's mainly written for people not yet familiar with Rails. For others it tells about how we're using Rails. 
-
 ## Code Overview
+
+Kassi is built with Ruby on Rails. Below there is a general code overview. It was originally written as a structure to a code review session that we held on one university course for people not yet familiar with Rails or Kassi. Even if it's mainly a list of words and half sentences, it can give some overview about the ways that we are using Rails in Kassi, even for people already familiar with it. And this wiki is editable, so feel free to improve it as you like. Add links, examples, more explanations etc.
 
 * Rails in general
   * Coder-friendly framework
