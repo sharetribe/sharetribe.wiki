@@ -8,7 +8,7 @@ Below the installation instructions there is space for OS-specific tips, so if y
 
 
 # Install "Ruby (we've used version 1.8.7), RubyGems and Rails 3":http://rubyonrails.org/download and "Git.":http://help.github.com/git-installation-redirect
-# Make sure you have access to some ASI server. Kassi uses ASI for user management and authorization, so it can't be used without. You can "install ASI yourself":http://wiki.github.com/sizzlelab/asi/asi-installation-guide or also temporarily use the test server of OtaSizzle project located in Finland. The default config (in config.example.yml) uses this test server. (you can also message "gnomet":http://github.com/gnomet if you need more info about this)
+# Make sure you understand the difference of [[Kassi and ASI]] and that you have access to some ASI server. Kassi uses ASI for user management and authorization, so it can't be used without. You can "install ASI yourself":http://wiki.github.com/sizzlelab/asi/asi-installation-guide or also temporarily use the test server of OtaSizzle project located in Finland. The default config (in config.example.yml) uses this test server. (you can also message "gnomet":http://github.com/gnomet if you need more info about this)
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sizzlelab/kassi.git@)
 #  @cp config/database.example.yml config/database.yml@
 # You need to have a database available for Kassi. And a user that has access to it. (If you are going to do development you should have separate databases for development and testing also).
