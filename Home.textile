@@ -27,7 +27,7 @@ Below the installation instructions there is space for OS-specific tips, so if y
 # (In the following 3 commands, leave out the @RAILS_ENV=production@ part if you want to get Kassi running in development mode.) Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
 # run sphinx index @rake RAILS_ENV=production thinking_sphinx:index@
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
-# If you want to enable Kassi to send email locally (in the development environment), you might want to change the email settings in the config file. There is an example of configuring settings using a gmail account, but you can also use any other email server. If you do not touch the settings, the development version works otherwise normally but might crash in instances where it tries to send email (like when sending a message to another user).
+# If you want to enable Kassi to send email locally (in the development environment), you might want to change the email settings in the config file. There is an example of configuring settings using a gmail account, but you can also use any other SMTP server. If you do not touch the settings, the development version works otherwise normally but might crash in instances where it tries to send email (like when sending a message to another user).
 # Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/, but the simpliest way is to use command @rails server@ which will start it on Mongrel, that is good option for development use. 
 
 
