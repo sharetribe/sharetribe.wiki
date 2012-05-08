@@ -24,8 +24,9 @@ As Kassi can be used in two modes, with or without ASI, to run the complete test
 
 Here are examples for aliases that you can put to .bash_login for example, to make it easy to test with and and without ASI:
 
-    alias tests="testsnoasi;testsasi;growlnotify -m finished All Tests"
+    alias tests="testsnoasi;testsasi"
     alias testsasi="export KASSI_TESTS_WITH_ASI=true;rake spec;cucumber --tags ~@pending --tags ~@only_without_asi;growlnotify -m finished Tests With ASI"
     alias testsnoasi="export KASSI_TESTS_WITH_ASI=false;rake spec;cucumber --tags ~@pending --tags ~@only_with_asi;growlnotify -m finished Tests Without ASI"
 
+If you are using Growl (and have [growlnotify](http://growl.info/extras.php#growlnotify) installed and want to be notified when tests finished, you can add `growlnotify -m finished Tests` in the end of the alias, separated by ; from the earlier commands, e.g. `alias tests="testsnoasi;testsasi;growlnotify -m finished All Tests"`
 **Using Kassi without ASI is a work in progress. Updating this page as we proceed.**
