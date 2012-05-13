@@ -123,9 +123,9 @@ Kassi is built with Ruby on Rails. Below there is a general code overview. It wa
 
 ## Testing in practice
 
-To run all the spec tests and the feature tests you need two commands
-    rake spec
-    cucumber --tags ~@pending
+To run all the spec tests and the feature tests you need two commands `rake spec` and `cucumber --tags ~@pending`
+
+If you have an ASI server available, it would good to run the tests also by using ASI, to keep things compatible. See [[Kassi and ASI]] for more info.
 
 ### Rspec tests
 
@@ -152,7 +152,6 @@ Cucumber tests use Cabybara and selenium to test the actions in actual browser w
 
 
  
-
 
 
 
