@@ -8,7 +8,7 @@ Below the installation instructions there is space for OS-specific tips, so if y
 
 
 # Install 
-**"Ruby (we use version 1.8.7 and don't guarantee everything working with others. If you need multiple versions of Ruby, "RVM":https://rvm.io// can help.)
+** "Ruby (we use version 1.8.7 and don't guarantee everything working with others. If you need multiple versions of Ruby, "RVM":https://rvm.io// can help.)
 ** RubyGems
 ** Bundler @gem install bundler@
 ** "Git.":http://help.github.com/git-installation-redirect
