@@ -12,4 +12,6 @@ Here are examples for aliases that you can put to .bash_login for example, to ma
     alias testsasi="export KASSI_TESTS_WITH_ASI=true;rake spec;cucumber --tags ~@pending --tags ~@only_without_asi"
     alias testsnoasi="export KASSI_TESTS_WITH_ASI=false;rake spec;cucumber --tags ~@pending --tags ~@only_with_asi"
 
+Remember that these aliases change the ENV variable and it stays that way, so if you run a single test after testsasi command, the KASSI_TESTS_WITH_ASI is still true and the test will be run in ASI mode.
+
 If you are using Growl (and have [growlnotify](http://growl.info/extras.php#growlnotify) installed and want to be notified when tests finished, you can add `growlnotify -m finished Tests` in the end of the alias, separated by ; from the earlier commands, e.g. `alias tests="testsnoasi;testsasi;growlnotify -m finished All Tests"`
