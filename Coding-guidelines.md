@@ -1,8 +1,13 @@
-**This page contains some advice and guidelines about the Kassi development. Please check this page before starting Kassi development.**
+**This page contains some advice and guidelines about the Sharetribe development. Please check this page before starting Sharetribe development.**
 
-## Code Overview
+## Git branching structure.
 
-Kassi is built with Ruby on Rails. Below there is a general code overview. It was originally written as a structure to a code review session that we held on one university course for people not yet familiar with Rails or Kassi. Even if it's mainly a list of words and half sentences, it can give some overview about the ways that we are using Rails in Kassi, even for people already familiar with it. And this wiki is editable, so feel free to improve it as you like. Add links, examples, more explanations etc.
+We use Git Flow branching logic. It's a handy helper tool that speeds up the process by grouping often used git commands to higher level functions. We recommend [downloading](https://github.com/nvie/gitflow) it and using it with the [default settings](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/).
+
+
+## Short intro to Rails and testing
+
+Below is a general code overview. **It was originally written as a structure to a code review session that we held on one university course for people not yet familiar with Rails or Sharetribe.** Even if it's mainly a list of words and half sentences, it can give some overview about the ways that we are using Rails in Sharetribe, even for people already familiar with it. And this wiki is editable, so feel free to improve it as you like. Add links, examples, more explanations etc.
 
 * Rails in general
   * Coder-friendly framework
