@@ -6,4 +6,4 @@ First generate public key and set it in github (instructions for mac: http://hel
 
 Then clone the repository: git clone git@github.com:sizzlelab/kassi.git
 
-For the workflow with branches you can take a look at "this guide":http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html but no need to stress about "squashing". Just rebase the commits from your dev branch to the main branch and push.
+For the workflow with branches you can take a look at "this guide":http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ We use the git-flow structure and you can use the "git flow helper app":https://github.com/nvie/gitflow with default settings
