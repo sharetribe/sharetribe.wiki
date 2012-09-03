@@ -4,6 +4,6 @@ h4. Workflow instructions
 
 First generate public key and set it in github (instructions for mac: http://help.github.com/mac-key-setup/)
 
-Then clone the repository: git clone git@github.com:sizzlelab/kassi.git
+Then clone the repository: git clone git@github.com:sharetribe/sharetribe.git
 
 For the workflow with branches you can take a look at "this guide":http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ We use the git-flow structure and you can use the "git flow helper app":https://github.com/nvie/gitflow with default settings
