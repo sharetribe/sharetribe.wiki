@@ -5,7 +5,35 @@
 We use Git Flow branching logic. It's a handy helper tool that speeds up the process by grouping often used git commands to higher level functions. We recommend [downloading](https://github.com/nvie/gitflow) it and using it with the [default settings](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/).
 
 
-## Short intro to Rails and testing
+## Testing in practice
+
+To run all the spec tests and the feature tests you need two commands `rake spec` and `cucumber --tags ~@pending`
+
+### Rspec tests
+
+In addition to running all the spec tests with
+    rake spec
+you can also run a single file with for example
+    rspec ./spec/helpers/locations_helper_spec.rb
+or even a single tests inside a file by pointing it with the line number:
+    rspec ./spec/helpers/locations_helper_spec.rb:23
+That makes it faster to test a single feature that you are changing. However, it's good practice to run the whole test set before sending your code for other people to use (or to develop on).
+
+### Cucumber tests (feature tests)
+
+In addition to running all the spec tests with
+    cucumber
+You can limit or select the tests with tags, for example exclude the tests that are marked as pending
+    cucumber --tags ~@pending
+Or you can run single file of tests with
+    cucumber features/listings/user_creates_a_new_listing.feature
+or even use a line number to select only a single test:
+    cucumber features/listings/user_edits_his_own_listing.feature:33
+
+Cucumber tests use Cabybara and Selenium to test the actions in actual browser window (Firefox by default).
+
+
+## Short intro to Rails and Sharetribe code (partially old)
 
 Below is a general code overview. **It was originally written as a structure to a code review session that we held on one university course for people not yet familiar with Rails or Sharetribe.** Even if it's mainly a list of words and half sentences, it can give some overview about the ways that we are using Rails in Sharetribe, even for people already familiar with it. And this wiki is editable, so feel free to improve it as you like. Add links, examples, more explanations etc.
 
@@ -66,7 +94,7 @@ Below is a general code overview. **It was originally written as a structure to 
     * listings_controller/ensure_current_user_is_listing_author
   * session
     * temporary storage of data (valid for a single browsing session)
-    * in Kassi saved in a cookie (a piece of code saved in user's computer)
+    * in Sharetribe saved in a cookie (a piece of code saved in user's computer)
     * information like knowledge about whether user has logged in etc.
 
   * flash
@@ -126,37 +154,7 @@ Below is a general code overview. **It was originally written as a structure to 
   * Forking and keeping up-to-date with upstream project: http://help.github.com/forking/
   * Sending a pull request (to adimns or to other group) when you finsihed some useful feature: http://help.github.com/pull-requests/
 
-## Testing in practice
-
-To run all the spec tests and the feature tests you need two commands `rake spec` and `cucumber --tags ~@pending`
-
-If you have an ASI server available, it would good to run the tests also by using ASI, to keep things compatible. See [[Kassi and ASI]] for more info.
-
-### Rspec tests
-
-In addition to running all the spec tests with
-    rake spec
-you can also run a single file with for example
-    rspec ./spec/helpers/locations_helper_spec.rb
-or even a single tests inside a file by pointing it with the line number:
-    rspec ./spec/helpers/locations_helper_spec.rb:23
-That makes it faster to test a single feature that you are changing. However, it's good practice to run the whole test set before sending your code for other people to use (or to develop on).
-
-### Cucumber tests (feature tests)
-
-In addition to running all the spec tests with
-    cucumber
-You can limit or select the tests with tags, for example exclude the tests that are marked as pending
-    cucumber --tags ~@pending
-Or you can run single file of tests with
-    cucumber features/listings/user_creates_a_new_listing.feature
-or even use a line number to select only a single test:
-    cucumber features/listings/user_edits_his_own_listing.feature:33
-
-Cucumber tests use Cabybara and selenium to test the actions in actual browser window (Firefox by default).
-
 
  
-
 
 
