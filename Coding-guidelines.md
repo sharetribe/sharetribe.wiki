@@ -2,7 +2,7 @@
 
 ## Git branching structure.
 
-We use Git Flow branching logic. It's a handy helper tool that speeds up the process by grouping often used git commands to higher level functions. We recommend [downloading](https://github.com/nvie/gitflow) it and using it with the [default settings](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/).
+We use Git Flow branching logic. It's a handy helper tool that speeds up the process by grouping often used git commands to higher level functions. We recommend [downloading](https://github.com/nvie/gitflow) it and using it with the [default settings](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/). There's also a [document with more details about our Branching logic and versioning](https://docs.google.com/document/d/1tqAbzvC9dLwUA7Be_2OrwULMYebtFn4OSqt2ffKK4fg/edit).
 
 
 ## Testing in practice
@@ -156,5 +156,4 @@ Below is a general code overview. **It was originally written as a structure to 
 
 
  
-
 
