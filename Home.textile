@@ -2,11 +2,11 @@ Welcome to the Sharetribe wiki!
 
 This is currently the central place for documentation related to running Sharetribe software on your server or participating in the development.
 
-The wiki is a community effort, so feel free to edit any page to improve the documentation. And if you feel that something is missing or wrong, please report in the "Issues":http://github.com/sizzlelab/kassi/issues.
+The wiki is a community effort, so feel free to edit any page to improve the documentation. And if you feel that something is missing or wrong, please report in the "Issues":https://github.com/sharetribe/sharetribe/issues.
 
 h3. Installation instructions
 
-NOTE: If you try installing and encounter problems, please report them for example in "Issues":http://github.com/sizzlelab/kassi/issues. We try to help you and enhance the documentation.
+NOTE: If you try installing and encounter problems, please report them for example in "Issues":https://github.com/sharetribe/sharetribe/issues. We try to help you and enhance the documentation.
 
 You can also ask for help in Sharetribe "Help & Support Flowdock":https://sharetribe.flowdock.com/invitations/dd71aff8775de59782a6acaa3889298b37b26065-help-support
 
@@ -21,13 +21,13 @@ Below the installation instructions there is space for Operating system-specific
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sharetribe/sharetribe.git@)
 # Go to the root folder of Sharetribe
 # @cp config/database.example.yml config/database.yml@
-# You need to have a database available for Kassi. And a db user account that has access to it. (If you are going to do development you should have separate databases for development and testing also).
+# You need to have a database available for Sharetribe. And a db user account that has access to it. (If you are going to do development you should have separate databases for development and testing also).
 ** You can "download MySQL from here.":http://dev.mysql.com/downloads/mysql/
 ** "These commands":https://gist.github.com/804314 can help you in the making of the needed user and databases.
 # Edit details according to your database to config/database.yml (if you are not going to develop Sharetribe, it's enough to fill in the production database)
 ** Probably you only need to change the passwords to the same that you used when creating the databases.
 #  @cp config/config.example.yml config/config.yml@
-# Edit details according to your system configuration to config/config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
+# Edit details according to your system configuration to config/config.yml. If there is something unclear, post a question for example to "Issues":https://github.com/sharetribe/sharetribe/issues.
 # Install Sphinx. Version 0.9.9 is recommended now as we haven't tested Sharetribe with newer ones. See "Sphinx installation instructions.":http://pat.github.com/ts/en/installing_sphinx.html (no need to start it yet. You can try running @searchd@ command, but it should fail at this point complaining about missing config)
 # Install "Imagemagick":http://www.imagemagick.org
 # You can install optional "Memcached":http://memcached.org/ if you want to enable faster caching in production environment.
