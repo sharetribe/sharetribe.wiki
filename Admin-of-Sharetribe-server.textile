@@ -1,6 +1,6 @@
 h2. Current admin UI
 
-Currently there is no specific management UI for admins to manage contents of the service. There is an admin view for feedbacks (at /admin/feedbacks) but there is nothing else at the moment.
+Currently there is no specific management UI for admins to manage contents of the service. There is an admin view for feedbacks, news and polls (at /admin/feedbacks) but there is nothing else at the moment.
 
 bq. If someone is interested to contribute on that side of Sharetribe, more comprehensible admin interface could be a good area, since the core development team is not working on that in near future.
 
@@ -10,11 +10,7 @@ In Rails console, most of the needed management tasks can be made but it is not 
 
 h3. Start the console
 
-@script/console@ (or @rails console@ in Rails3)
-
-It starts in development environment by default. To start in production environment (to make changes to production database etc.) use
-
-@script/console production  (or @rails console production@ in Rails3)
+@rails console production@ (or use development you want that environment and db to be used)
 
 h3. Run commands as ruby code
 
@@ -28,8 +24,6 @@ or in two phases:
 
 @p = Person.find_by_id("the_guid_the_targer_person")@
 @p.destroy@
-
-NOTE: This does not remove the person from ASI database. If you need to remove it from there too, you need to do the similar thing in ASI console.
 
 h4. Modify (or delete) a listing
 
