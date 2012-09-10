@@ -1,39 +1,45 @@
-Welcome to the Kassi wiki!
+Welcome to the Sharetribe wiki!
+
+This is currently the central place for documentation related to running Sharetribe software on your server or participating in the development.
+
+The wiki is a community effort, so feel free to edit any page to improve the documentation. And if you feel that something is missing or wrong, please report in the "Issues":http://github.com/sizzlelab/kassi/issues.
 
 h3. Installation instructions
 
-NOTE: these installation instructionss are bit vague at the moment. If you try installing and encounter problems, please report them for example in "Issues":http://github.com/sizzlelab/kassi/issues. And if you notice some steps missing, please edit the wiki and add them. We also try to keep enhancing the level of the documentation.
+NOTE: If you try installing and encounter problems, please report them for example in "Issues":http://github.com/sizzlelab/kassi/issues. We try to help you and enhance the documentation.
 
-Below the installation instructions there is space for OS-specific tips, so if you have problems, check there, and if you get your problem solved, add instructions to the tips section.
+You can also ask for help in Sharetribe "Help & Support Flowdock":https://sharetribe.flowdock.com/invitations/dd71aff8775de59782a6acaa3889298b37b26065-help-support
+
+Below the installation instructions there is space for Operating system-specific tips, so if you have problems, check there, and if you get your problem solved, add instructions to the tips section.
 
 
 # Install 
-** "Ruby (we use version 1.8.7 and don't guarantee everything working with others. If you need multiple versions of Ruby, "RVM":https://rvm.io// can help.)
-** RubyGems
-** Bundler @gem install bundler@
+** "Ruby (we use currently version 1.8.7 and don't guarantee everything working with others. If you need multiple versions of Ruby, "RVM":https://rvm.io// can help.)
+** "RubyGems":http://rubygems.org/
+** Bundler @gem install bundler@ 
 ** "Git.":http://help.github.com/git-installation-redirect
-# If want to use ASI (Aalto Social Interface) to manage user accounts, take a look at [[Kassi and ASI]] page. IF you don't know about ASI, just ignore this one.
-# Get the code (git clone is probably easiest way: @git clone git://github.com/sizzlelab/kassi.git@)
-#  @cp config/database.example.yml config/database.yml@
-# You need to have a database available for Kassi. And a user that has access to it. (If you are going to do development you should have separate databases for development and testing also).
+# Get the code (git clone is probably easiest way: @git clone git://github.com/sharetribe/sharetribe.git@)
+# Go to the root folder of Sharetribe
+# @cp config/database.example.yml config/database.yml@
+# You need to have a database available for Kassi. And a db user account that has access to it. (If you are going to do development you should have separate databases for development and testing also).
 ** You can "download MySQL from here.":http://dev.mysql.com/downloads/mysql/
 ** "These commands":https://gist.github.com/804314 can help you in the making of the needed user and databases.
-# Edit details according to your database to database.yml (if you are not going to develop Kassi, it's enough to fill in the production database)
+# Edit details according to your database to config/database.yml (if you are not going to develop Sharetribe, it's enough to fill in the production database)
 ** Probably you only need to change the passwords to the same that you used when creating the databases.
 #  @cp config/config.example.yml config/config.yml@
-# Edit details according to your system configuration to config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
-# Install Sphinx. Version 0.9.9 is recommended as we haven't tested Kassi with newer ones. See "Sphinx installation instructions.":http://freelancing-god.github.com/ts/en/installing_sphinx.html (no need to start it yet. You can try running @searchd@ command, but it should fail at this point complaining about missing config)
+# Edit details according to your system configuration to config/config.yml. If there is something unclear, post a question for example to "Issues":http://github.com/sizzlelab/kassi/issues.
+# Install Sphinx. Version 0.9.9 is recommended now as we haven't tested Sharetribe with newer ones. See "Sphinx installation instructions.":http://pat.github.com/ts/en/installing_sphinx.html (no need to start it yet. You can try running @searchd@ command, but it should fail at this point complaining about missing config)
 # Install "Imagemagick":http://www.imagemagick.org
 # You can install optional "Memcached":http://memcached.org/ if you want to enable faster caching in production environment.
 # You may have more success installing the mysql gem manually at this point, particularly on Mac OS X 10.6 (see tips below)
  @gem install mysql@
-# run @bundle install@ in the project root directory (kassi) to install required gems
-# (In the following 3 commands, leave out the @RAILS_ENV=production@ part if you want to get Kassi running in development mode.) Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
+# run @bundle install@ in the project root directory (sharetribe) to install required gems
+# (In the following commands, leave out the @RAILS_ENV=production@ part if you want to get Sharetribe running in development mode.) Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
 # run sphinx index @rake RAILS_ENV=production thinking_sphinx:index@
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
-# Kassi server can serve multiple Kassi communities that are separated by subdomains. You need at least one community to use Kassi. You can create communities currently by opening the rails console (with command @rails console production@ (or leave the production away if you want to create a community for the develepment env)). In the console use command @Community.create({:name=>"name_of_your_community",:domain=>"ourcommunity"})@ to create a community that can be accessed in http://ourcommunity.yourdomain.com. If you don't have a separate domain, you can use lvh.me to point to localhost. (e.g. http://ourcommunity.lvh.me:3000 if server in default port 3000). 
-# If you want to enable Kassi to send email locally (in the development environment), you might want to change the email settings in the config file. There is an example of configuring settings using a gmail account, but you can also use any other SMTP server. If you do not touch the settings, the development version works otherwise normally but might crash in instances where it tries to send email (like when sending a message to another user).
-# Invoke the delayed job worker on your local machine: rake jobs:work . The worker processes tasks that are done in the background, like sending email notifications and assigning badges to people. 
+# Sharetribe server can serve multiple Sharetribe communities (tribes) that are separated by subdomains. You need at least one community to use Sharetribe. You can create communities currently by opening the rails console (with command @rails console production@ (or leave the production away if you want to create a community for the develepment database)). In the console use command @Community.create({:name=>"name_of_your_community",:domain=>"ourcommunity"})@ to create a community that can be accessed in http://ourcommunity.yourdomain.com. If you don't have a separate domain, you can use lvh.me to point to localhost. (e.g. http://ourcommunity.lvh.me:3000 if server in default port 3000). 
+# If you want to enable Sharetribe to send email locally (in the development environment), you might want to change the email settings in the config file. There is an example of configuring settings using a gmail account, but you can also use any other SMTP server. If you do not touch the settings, the development version works otherwise normally but might crash in instances where it tries to send email (like when sending a message to another user).
+# Invoke the delayed job worker on your local machine: @rake RAILS_ENV=production jobs:work@ . The worker processes tasks that are done in the background, like sending email notifications and assigning badges to people. 
 # Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/, but the simplest way is to use command @rails server@ which will start it on Mongrel, that is good option for development use. 
 
 
@@ -55,20 +61,21 @@ h5. Mac Os X
 
 ********************************************
 
-h3. Administering the installed Kassi server
+h3. Admin & Management of the installed Sharetribe server
 
-Most of the management operations need to be done in the Rails console.[[Admin of kassi server]] page contains some help for that.
+Most of the management operations need to be done in the Rails console.[[Admin of Sharetribe server]] page contains some help for that.
 
 h3. Contribute to development
 
 If you want to see what is currently being done by the core development team, you can take a look at the "Pivotal Tracker":http://www.pivotaltracker.com/projects/76849
 
 # Install git: "instructions":http://book.git-scm.com/2_installing_git.html
-# If you are a collaborator, see [[Collaborator guide]] otherwise fork the project.
+# If you are a collaborator with push rights to main repo, see [[Collaborator guide]] otherwise fork the project.
 # Check git instructions if needed from: "learn.github.com":http://learn.github.com/
 # Run all tests and make sure they all pass. (see bottom of the [[Coding Guidelines]] page for details.)
-# Make changes to the code and do tests for your features. See our [[Coding Guidelines]] if you need guidance in this!
+# If you are a collaborator pushing directly to main repo, you must use "Git Flow type of branching":http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ . We recommend installing and using "Git Flow":https://github.com/nvie/gitflow in any case as it makes it very simple to follow good branching logic.
+# Make changes to the code in a feature branch and do tests for your features. See our [[Coding Guidelines]] if you need guidance in this!
 # Make sure the old and new tests pass.
 # Commiting changes with informative english commit message that explains the changes you've made. "This article":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html gives nice example of how to format commit comments.
 ** if you are a collaborator, you can push directly, if you set the ssh-key on your profile
-** otherwise make a push to your own forked repository and if you thing that the commit would be useful for the main Kassi branch, please make a pull request by clicking the "Pull request" button in your project or on the page of your commit. "This github guide":http://help.github.com/forking/ explains forking nicely.
+** otherwise make a push to your own forked repository and if you thing that the commit would be useful for the main Sharetribe branch, please make a pull request by clicking the "Pull request" button in your project or on the page of your commit. "This github guide":http://help.github.com/forking/ explains forking nicely.
