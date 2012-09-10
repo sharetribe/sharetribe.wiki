@@ -1,3 +1,9 @@
+# NOTE: SHARETRIBE DOESN'T SUPPORT ASI ANYMORE IN NEWEST VERSION
+
+If you need support for ASI you can use Sharetribe version 2.2.1 But there's no official support for that anymore.
+
+## Below is the older doc for reference in case someone needs
+
 Kassi can be used with an Aalto Social Interface (ASI) <https://github.com/sizzlelab/> to allow storing user accounts to a centralized server that can serve multiple different applications with the same accounts. If you only want to run Kassi, it's simpler without ASI. That is also the default configuration of Kassi. You can adjust this by changing the `use_asi` parameter in config.yml.
 
 ### Running tests with and without ASI
