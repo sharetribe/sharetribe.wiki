@@ -69,6 +69,8 @@ h3. Contribute to development
 
 If you want to see what is currently being done by the core development team, you can take a look at the "Pivotal Tracker":http://www.pivotaltracker.com/projects/76849
 
+We also recommend to join the "Sharetribe Development Flowdock":https://sharetribe.flowdock.com/invitations/4f606b0784e5758bfdb25c30515df47cff28f7d5-main where you can get the fastest answers for your questions and get to know the other developers. (If you prefer using IRC client for dev chat, "that's possible too":https://www.flowdock.com/help/irc after you create a "Flowdock":https://flowdock.com/ account) 
+
 # Install git: "instructions":http://book.git-scm.com/2_installing_git.html
 # If you are a collaborator with push rights to main repo, see [[Collaborator guide]] otherwise fork the project.
 # Check git instructions if needed from: "learn.github.com":http://learn.github.com/
