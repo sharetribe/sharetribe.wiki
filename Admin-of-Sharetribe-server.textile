@@ -2,9 +2,9 @@ h2. Current admin UI
 
 Currently there is no specific management UI for admins to manage contents of the service. There is an admin view for feedbacks (at /admin/feedbacks) but there is nothing else at the moment.
 
-bq. If someone is interested to contribute on that side of Kassi, more comprehensible admin interface could be a good area, since the core development team is not working on that in near future.
+bq. If someone is interested to contribute on that side of Sharetribe, more comprehensible admin interface could be a good area, since the core development team is not working on that in near future.
 
-h2. Managing Kassi with Rails console
+h2. Managing Sharetribe with Rails console
 
 In Rails console, most of the needed management tasks can be made but it is not the most user friendly environment.. :/
 
