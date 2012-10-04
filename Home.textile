@@ -49,8 +49,14 @@ h4. Tips for different platforms and OS
 
 h5. Windows
 
-* Note that the installation instructions are written for *nix-based systems so you need to change the commands a little to make them work in windows (e.g. @cp@ becomes @copy@ in windows)
-* There is a "separate guide for windows installation":https://github.com/tlsalmin/kassi/wiki/HOW-TO-install-kassi-in-Windows-(for-Development-only) written by "vbtdung":https://github.com/vbtdung 
+* The core team is doing development on macs and running servers on linux, so we don't have experience on running Sharetribe on Windows. It is possible, but with guidance you might have to rely on the community support.
+** There is a (bit outdated) "separate guide for windows installation":https://github.com/tlsalmin/kassi/wiki/HOW-TO-install-kassi-in-Windows-(for-Development-only) written by "vbtdung":https://github.com/vbtdung 
+* Note that the installation instructions on this page are written for *nix-based systems so you need to change the commands a little to make them work in windows (e.g. @cp@ becomes @copy@ in windows)
+* You may need to add few windows specific gems to Gemfile. Versions prior to 2.3.0 included these, but because they caused trouble running Sharetribe on Heroku, we decided to remove them from the default Gemfile. You can just add these lines to Gemfile and run "bundle install".
+@gem 'win32console', :platforms => [:mswin, :mingw]@
+@gem 'win32-process', :platforms => [:mswin, :mingw]@
+
+
 
 h5. Mac Os X
 
