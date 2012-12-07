@@ -20,13 +20,13 @@ Below the installation instructions there is space for Operating system-specific
 ** "Git.":http://help.github.com/git-installation-redirect
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sharetribe/sharetribe.git@)
 # Go to the root folder of Sharetribe
-# @cp config/database.example.yml config/database.yml@
-# You need to have a database available for Sharetribe. And a DB user account that has access to it. (If you are going to do development you should have separate databases for development and testing also).
+# Copy the example database configuration file as database.yml, which will be used to read the database information: @cp config/database.example.yml config/database.yml@
+# You need to have a database available for Sharetribe and a DB user account that has access to it. We have only used MySQL, so on guarantees of things working with others (e.g. PostgreSQL). (If you are going to do development you should have separate databases for development and testing also).
 ** You can "download MySQL from here.":http://dev.mysql.com/downloads/mysql/
 ** "These commands":https://gist.github.com/804314 can help you in the making of the needed user and databases.
 # Edit details according to your database to config/database.yml (if you are not going to develop Sharetribe, it's enough to fill in the production database)
 ** Probably you only need to change the passwords to the same that you used when creating the databases.
-#  @cp config/config.example.yml config/config.yml@
+# Copy the example configuration file as config.yml, which will be used to read the Sharetribe configuration information:  @cp config/config.example.yml config/config.yml@
 # Edit details according to your system configuration to config/config.yml. If there is something unclear, post a question for example to "Issues":https://github.com/sharetribe/sharetribe/issues.
 ** If you are planning to run Sharetribe in production mode on your local machine (without Apache or similar server in front) you'll need to set the value of serve_static_assets_in_production to true (to make images and CSS files show correctly). Otherwise leave it as it is.
 # Install Sphinx. Version 0.9.9 is recommended now as we haven't tested Sharetribe with newer ones. See "Sphinx installation instructions.":http://pat.github.com/ts/en/installing_sphinx.html (no need to start it yet. You can try running @searchd@ command, but it should fail at this point complaining about missing config)
@@ -38,9 +38,10 @@ Below the installation instructions there is space for Operating system-specific
 # (In the following commands, leave out the @RAILS_ENV=production@ part if you want to get Sharetribe running in development mode.) Load the database structure to your database: @rake RAILS_ENV=production db:schema:load@
 # run sphinx index @rake RAILS_ENV=production thinking_sphinx:index@
 # start sphinx daemon @rake RAILS_ENV=production thinking_sphinx:start@
+# If you want to run Sharetribe in production mode (i.e. you are not developing the software) you'll need to precompile the assets. This puts the Javascript and CSS files in right places. Use command: @rake assets:precompile@
 # If you want to enable Sharetribe to send email locally (in the development environment), you might want to change the email settings in the config file. There is an example of configuring settings using a gmail account, but you can also use any other SMTP server. If you do not touch the settings, the development version works otherwise normally but might crash in instances where it tries to send email (like when sending a message to another user).
 # Invoke the delayed job worker on your local machine: @rake RAILS_ENV=production jobs:work@ . The worker processes tasks that are done in the background, like sending email notifications and assigning badges to people. 
-# Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/, but the simplest way is to use command @rails server@ which will start it on Webrick, that is good option for development use.
+# Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/, but the simplest way is to use command @rails server@ which will start it on Webrick, which is good option for development use.
 ** To start the server in production environment, use command @rails server -e production@ 
 # Sharetribe server can serve multiple Sharetribe communities (tribes) that are separated by subdomains. You need at least one community to use Sharetribe. The current logic with subdomains is that www shows the frontpage which can be used to create new communities, and other subdomains are reserved for those communities. To create a community, go to www.yourdomain.com (or www.lvh.me:3000 if you are running on your local machine with the default port 3000.) Follow the instructions to create a community. After that you can access it with the subdomain selected.
 
