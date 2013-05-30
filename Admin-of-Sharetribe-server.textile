@@ -22,7 +22,7 @@ find the person using any active record finder
 @p = Person.find_by_email("email_of_person")@
 
 update values
-@p.update_attribute(:admin, true)@
+@p.update_attribute(:is_admin, true)@
 @p.update_attribute(:usename. "new_username")@
 etc.
 
