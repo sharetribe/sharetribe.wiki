@@ -16,6 +16,16 @@ h3. Run commands as ruby code
 
 Most of the stuff that you could write in ruby code (in the controllers for example) works in the console.
 
+h4. Modify a user account
+
+find the person using any active record finder
+@p = Person.find_by_email("email_of_person")@
+
+update values
+@p.update_attribute(:admin, true)@
+@p.update_attribute(:usename. "new_username")@
+etc.
+
 h4. Delete a specific user
 
 @Person.find_by_id("the_guid_the_targer_person").destroy@
@@ -24,6 +34,7 @@ or in two phases:
 
 @p = Person.find_by_id("the_guid_the_targer_person")@
 @p.destroy@
+
 
 h4. Modify (or delete) a listing
 
