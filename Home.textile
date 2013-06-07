@@ -70,6 +70,58 @@ h5. Ubuntu (and Linux in general)
 
 * If, during precompile, you face an error like @Could not find a JavaScript runtime. See https://github.com/sstephenson/execjs for a list of available runtimes.@, you have to install nodejs. Execute @sudo apt-get install nodejs@ and run precompile again.
 
+* These are the bash commands I used to install Sharetribe on a fresh Ubuntu 12.10 box:
+<pre><code>
+- sudo aptitude install ruby1.9.3
+- sudo gem install bundler
+- sudo aptitude install git
+- git clone git://github.com/sharetribe/sharetribe.git
+- cd sharetribe
+- cp config/database.example.yml config/database.yml
+- sudo aptitude install mysql-server-5.5
+- sudo mysql_secure_installation
+- <execute 2 production SQL commands>
+- emacs config/database.yml
+	- edit the pw of "sharetribe_production"
+- cp config/config.example.yml config/config.yml
+- emacs config/config.yml
+	- check all once
+	- don't forget serve_static_assets_in_production = true (if not using Apache?)
+- sudo aptitude install sphinxsearch
+- sudo aptitude install imagemagick
+- sudo aptitude install build-essential mysql-client libmysql-ruby libmysqlclient-dev
+- sudo gem install mysql2 -v 0.2.7
+- sudo aptitude install libxml2-dev libxslt-dev
+- emacs Gemfile.lock
+	- change money-rails (0.8.0) to money-rails (0.8.1)
+- bundle install
+- rake RAILS_ENV=production db:schema:load
+- (note: if you ever want to uninstall all ruby gems)
+	- sudo su
+	- gem list | cut -d" " -f1 | xargs gem uninstall -aIx
+- sudo aptitude install nodejs
+- rake RAILS_ENV=production db:seed
+- rake RAILS_ENV=production thinking_sphinx:index
+- rake RAILS_ENV=production thinking_sphinx:start
+- emacs app/assets/stylesheets/application.scss.erb
+	- prepend this to the <% %> block at the top:
+		require "#{Rails.root}/app/helpers/scss_helper.rb"
+- rake assets:precompile
+- to enable logs in production (Passenger+Apache)
+	- emacs config/application.rb
+	- comment out the lines:
+		if Rails.env.production? || Rails.env.staging? 
+			config.logger = Logger.new(STDOUT)
+			config.logger.level = Logger.const_get(ENV['LOG_LEVEL'] ? ENV['LOG_LEVEL'].upcase : 'INFO')
+		end
+- emacs app/views/layouts/application.haml
+	- delete the last include IE9 javascript imports
+- sudo aptitude install apache2 libapache2-mod-passenger
+- sudo gem install passenger
+- edit the apache site config file
+- rake RAILS_ENV=production jobs:work
+</code></pre>
+
 
 ********************************************
 
