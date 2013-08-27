@@ -43,7 +43,10 @@ Below the installation instructions there is space for Operating system-specific
 # Invoke the delayed job worker on your local machine: @rake RAILS_ENV=production jobs:work@ . The worker processes tasks that are done in the background, like sending email notifications and assigning badges to people. 
 # Start the server. There are many options for this, lately we have been using "Passenger":http://www.modrails.com/, but the simplest way is to use command @rails server@ which will start it on Webrick, which is good option for development use.
 ** To start the server in production environment, use command @rails server -e production@ 
-# Sharetribe server can serve multiple Sharetribe communities (tribes) that are separated by subdomains. You need at least one community to use Sharetribe. The current logic with subdomains is that www shows the frontpage which can be used to create new communities, and other subdomains are reserved for those communities. To create a community, go to www.yourdomain.com (or www.lvh.me:3000 if you are running on your local machine with the default port 3000.) Follow the instructions to create a community. After that you can access it with the subdomain selected.
+# Sharetribe server can serve multiple Sharetribe communities (tribes) that are separated by subdomains. You need at least one community to use Sharetribe. To create a community, start the Rails Console: @rails console production@ and choose the name and subdomain for your community and insert them in the following command:
+@Community.create(:name => "your_chosen_name_here", :domain => "your_chosen_subdomain_here")@
+# go to your selected community address (your_chosen_subdomain_here.yourdomain.com or your_chosen_subdomain_here.lvh.me:3000) and register as a user. The first registered user will be automatically made as an admin in that community. 
+
 
 h4. Tips for different platforms and OS
 
