@@ -67,7 +67,9 @@ h5. Mac Os X
 
 * Paths and mysql-libs can cause problems with sphinx. At one computer running OS X we tried all kinds of trick to let sphinx know where the mysql libraries are, but none of them fixed the issue. The final and working method was to copy the missing library file directly to the project directory.. :D
 
-
+* RVM requires both Xcode and Command Line Tools for Xcode to be installed
+** Install Xcode from App Store
+** To install Command Line Tools for Xcode, open Xcode and from the application menu, select Xcode > Open Developer Tools > More Developer Tools...
 
 h5. Ubuntu (and Linux in general)
 
