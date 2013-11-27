@@ -32,6 +32,45 @@ or even use a line number to select only a single test:
 
 Cucumber tests use Cabybara and Selenium to test the actions in actual browser window (Firefox by default).
 
+### Guard
+
+To speed up tests, you can use `guard`. Internally, `guard` uses `spork` to preload Rails environment. It also watches file changes and runs RSpecs automatically.
+
+#### Running RSpec tests with guard
+
+Guard watches file changes and runs specs automatically. To manually trigger specs to run, type: 
+
+```shell
+guard> all
+```
+
+#### Running Cucumber tests in Firefox with guard
+
+When guard is running in another tab, type:
+
+```shell
+cucumber
+```
+
+#### Running Cucumber tests in PhantomJS (without opening/closing browser)
+
+In tab 1: Open PhantomJS
+
+```shell
+phantomjs --webdriver=8910
+```
+
+In tab 2: Open guard
+
+```shell
+PHANTOMJS=true guard
+```
+
+In tab 3: Run tests
+
+```shell
+cucumber
+```
 
 ## Short intro to Rails and Sharetribe code (partially old)
 
