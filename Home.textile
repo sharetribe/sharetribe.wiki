@@ -21,7 +21,7 @@ Below the installation instructions there is space for Operating system-specific
 # Get the code (git clone is probably easiest way: @git clone git://github.com/sharetribe/sharetribe.git@)
 # Go to the root folder of Sharetribe
 # Copy the example database configuration file as database.yml, which will be used to read the database information: @cp config/database.example.yml config/database.yml@
-# You need to have a database available for Sharetribe and a DB user account that has access to it. We have only used MySQL, so on guarantees of things working with others (e.g. PostgreSQL). (If you are going to do development you should have separate databases for development and testing also).
+# You need to have a database available for Sharetribe and a DB user account that has access to it. We have only used MySQL, so we give no guarantees of things working with others (e.g. PostgreSQL). (If you are going to do development you should have separate databases for development and testing also).
 ** You can "download MySQL from here.":http://dev.mysql.com/downloads/mysql/
 ** "These commands":https://gist.github.com/804314 can help you in the making of the needed user and databases.
 # Edit details according to your database to config/database.yml (if you are not going to develop Sharetribe, it's enough to fill in the production database)
