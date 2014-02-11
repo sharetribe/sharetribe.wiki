@@ -8,7 +8,7 @@ h3. Installation instructions
 
 NOTE: If you try installing and encounter problems, please report them for example in "Issues":https://github.com/sharetribe/sharetribe/issues. We try to help you and enhance the documentation.
 
-You can also ask for help in Sharetribe "Help & Support Flowdock":https://sharetribe.flowdock.com/invitations/dd71aff8775de59782a6acaa3889298b37b26065-help-support
+You can also ask for help in Sharetribe "Help & Support Flowdock":https://www.flowdock.com/invitations/dd71aff8775de59782a6acaa3889298b37b26065-help-support
 
 Below the installation instructions there is space for Operating system-specific tips, so if you have problems, check there, and if you get your problem solved, add instructions to the tips section.
 
