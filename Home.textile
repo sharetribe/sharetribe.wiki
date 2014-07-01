@@ -26,7 +26,7 @@ Below the installation instructions there is space for Operating system-specific
 ** "These commands":https://gist.github.com/804314 can help you in the making of the needed user and databases.
 # Edit details according to your database to config/database.yml (if you are not going to develop Sharetribe, it's enough to fill in the production database)
 ** Probably you only need to change the passwords to the same that you used when creating the databases.
-# Copy the example configuration file as config.yml, which will be used to read the Sharetribe configuration information:  @cp config/config.example.yml config/config.yml@
+# Copy the example configuration file as config.yml, which will be used to read the Sharetribe configuration information:  @cp config/config.defaults.yml config/config.yml@
 # Edit details according to your system configuration to config/config.yml. If there is something unclear, post a question for example to "Issues":https://github.com/sharetribe/sharetribe/issues.
 ** If you are planning to run Sharetribe in production mode on your local machine (without Apache or similar server in front) you'll need to set the value of serve_static_assets_in_production to true (to make images and CSS files show correctly). Otherwise leave it as it is.
 # Install Sphinx. Version 2.0.6 has been used successfully, but probably also newer and older (>0.9.9) versions will work. See "Sphinx installation instructions.":http://pat.github.com/ts/en/installing_sphinx.html (no need to start it yet. You can try running @searchd@ command, but it should fail at this point complaining about missing config)
