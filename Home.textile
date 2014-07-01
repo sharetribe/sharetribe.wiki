@@ -14,7 +14,7 @@ Below the installation instructions there is space for Operating system-specific
 
 
 # Install 
-** "Ruby (we use currently version 1.9.3 and don't guarantee everything working with others. If you need multiple versions of Ruby, "RVM":https://rvm.io// can help.)
+** "Ruby (we use currently version 2.1.1 and don't guarantee everything working with others. If you need multiple versions of Ruby, "RVM":https://rvm.io// can help.)
 ** "RubyGems":http://rubygems.org/
 ** Bundler @gem install bundler@ 
 ** "Git.":http://help.github.com/git-installation-redirect
