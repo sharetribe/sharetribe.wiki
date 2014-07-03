@@ -1,10 +1,14 @@
 Welcome to the Sharetribe wiki!
 
+*WARNING! The wiki is OUTDATED. For installation instructions, see "README.md":https://github.com/sharetribe/sharetribe/blob/master/README.md*
+
 This is currently the central place for documentation related to running Sharetribe software on your server or participating in the development.
 
 The wiki is a community effort, so feel free to edit any page to improve the documentation. And if you feel that something is missing or wrong, please report in the "Issues":https://github.com/sharetribe/sharetribe/issues.
 
 h3. Installation instructions
+
+*WARNING! The wiki is OUTDATED. For installation instructions, see "README.md":https://github.com/sharetribe/sharetribe/blob/master/README.md*
 
 NOTE: If you try installing and encounter problems, please report them for example in "Issues":https://github.com/sharetribe/sharetribe/issues. We try to help you and enhance the documentation.
 
