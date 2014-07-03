@@ -5,87 +5,6 @@ NOTE: If you try installing and encounter problems, please report them for examp
 You can also ask for help in Sharetribe "Development Flowdock":https://www.flowdock.com/invitations/4f606b0784e5758bfdb25c30515df47cff28f7d5-main
 
 
-h4. Tips for different platforms and OS
-
-h5. Windows
-
-* The core team is doing development on macs and running servers on linux, so we don't have experience on running Sharetribe on Windows. It is possible, but with guidance you might have to rely on the community support.
-** There is a (bit outdated) "separate guide for windows installation":https://github.com/tlsalmin/kassi/wiki/HOW-TO-install-kassi-in-Windows-(for-Development-only) written by "vbtdung":https://github.com/vbtdung 
-* Note that the installation instructions on this page are written for *nix-based systems so you need to change the commands a little to make them work in windows (e.g. @cp@ becomes @copy@ in windows)
-* You may need to add few windows specific gems to Gemfile. Versions prior to 2.3.0 included these, but because they caused trouble running Sharetribe on Heroku, we decided to remove them from the default Gemfile. You can just add these lines to Gemfile and run "bundle install".
-@gem 'win32console', :platforms => [:mswin, :mingw]@
-@gem 'win32-process', :platforms => [:mswin, :mingw]@
-
-
-
-h5. Mac Os X
-
-* If you are using MySQL, please note that Mac OS X 10.6 requires a 64-bit version of MySQL.
-
-* Paths and mysql-libs can cause problems with sphinx. At one computer running OS X we tried all kinds of trick to let sphinx know where the mysql libraries are, but none of them fixed the issue. The final and working method was to copy the missing library file directly to the project directory.. :D
-** If you use home brew, you can try installing sphinx with this command: `brew install sphinx --mysql`
-
-* RVM requires both Xcode and Command Line Tools for Xcode to be installed
-** Install Xcode from App Store
-** To install Command Line Tools for Xcode, open Xcode and from the application menu, select Xcode > Open Developer Tools > More Developer Tools...
-
-h5. Ubuntu (and Linux in general)
-
-* If, during precompile, you face an error like @Could not find a JavaScript runtime. See https://github.com/sstephenson/execjs for a list of available runtimes.@, you have to install nodejs. Execute @sudo apt-get install nodejs@ and run precompile again.
-
-* These are the bash commands I used to install Sharetribe on a fresh Ubuntu 12.10 box:
-<pre><code>
-- sudo aptitude install ruby1.9.3
-- sudo gem install bundler
-- sudo aptitude install git
-- git clone git://github.com/sharetribe/sharetribe.git
-- cd sharetribe
-- cp config/database.example.yml config/database.yml
-- sudo aptitude install mysql-server-5.5
-- sudo mysql_secure_installation
-- <execute 2 production SQL commands>
-- emacs config/database.yml
-	- edit the pw of "sharetribe_production"
-- cp config/config.example.yml config/config.yml
-- emacs config/config.yml
-	- check all once
-	- don't forget serve_static_assets_in_production = true (if not using Apache?)
-- sudo aptitude install sphinxsearch
-- sudo aptitude install imagemagick
-- sudo aptitude install build-essential mysql-client libmysql-ruby libmysqlclient-dev
-- sudo gem install mysql2 -v 0.2.7
-- sudo aptitude install libxml2-dev libxslt-dev
-- emacs Gemfile.lock
-	- change money-rails (0.8.0) to money-rails (0.8.1)
-- bundle install
-- rake RAILS_ENV=production db:schema:load
-- (note: if you ever want to uninstall all ruby gems)
-	- sudo su
-	- gem list | cut -d" " -f1 | xargs gem uninstall -aIx
-- sudo aptitude install nodejs
-- rake RAILS_ENV=production db:seed
-- rake RAILS_ENV=production thinking_sphinx:index
-- rake RAILS_ENV=production thinking_sphinx:start
-- emacs app/assets/stylesheets/application.scss.erb
-	- prepend this to the <% %> block at the top:
-		require "#{Rails.root}/app/helpers/scss_helper.rb"
-- rake assets:precompile
-- to enable logs in production (Passenger+Apache)
-	- emacs config/application.rb
-	- comment out the lines:
-		if Rails.env.production? || Rails.env.staging? 
-			config.logger = Logger.new(STDOUT)
-			config.logger.level = Logger.const_get(ENV['LOG_LEVEL'] ? ENV['LOG_LEVEL'].upcase : 'INFO')
-		end
-- emacs app/views/layouts/application.haml
-	- delete the last include IE9 javascript imports
-- sudo aptitude install apache2 libapache2-mod-passenger
-- sudo gem install passenger
-- edit the apache site config file
-- rake RAILS_ENV=production jobs:work
-</code></pre>
-
-
 ********************************************
 
 h3. Admin & Management of the installed Sharetribe server
@@ -94,17 +13,4 @@ Most of the management operations need to be done in the Rails console.[[Admin o
 
 h3. Contribute to development
 
-If you want to see what is currently being done by the core development team, you can take a look at the "Roadmap":https://docs.google.com/document/d/1BkJe9DcmURE8rqrgT9BIVBSHyE29rc7NM9VCZj5ZvVc/edit?usp=sharing
-
-We also recommend to join the "Sharetribe Development Flowdock":https://www.flowdock.com/invitations/4f606b0784e5758bfdb25c30515df47cff28f7d5-main where you can get the fastest answers for your questions and get to know the other developers. (If you prefer using IRC client for dev chat, "that's possible too":https://www.flowdock.com/help/irc after you create a "Flowdock":https://flowdock.com/ account) 
-
-# Install git: "instructions":http://book.git-scm.com/2_installing_git.html
-# If you are a collaborator with push rights to main repo, see [[Collaborator guide]] otherwise fork the project.
-# Check git instructions if needed from: "learn.github.com":http://learn.github.com/
-# Run all tests and make sure they all pass. (see bottom of the [[Coding Guidelines]] page for details.)
-# If you are a collaborator pushing directly to main repo, you must use "Git Flow type of branching":http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ . We recommend installing and using "Git Flow":https://github.com/nvie/gitflow in any case as it makes it very simple to follow good branching logic.
-# Make changes to the code in a feature branch and do tests for your features. See our [[Coding Guidelines]] if you need guidance in this!
-# Make sure the old and new tests pass.
-# Commiting changes with informative english commit message that explains the changes you've made. "This article":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html gives nice example of how to format commit comments.
-** if you are a collaborator, you can push directly, if you set the ssh-key on your profile
-** otherwise make a push to your own forked repository and if you thing that the commit would be useful for the main Sharetribe branch, please make a pull request by clicking the "Pull request" button in your project or on the page of your commit. "This github guide":http://help.github.com/forking/ explains forking nicely.
+See "CONTRIBUTING.md":https://github.com/sharetribe/sharetribe/blob/master/CONTRIBUTING.md for general contributing guidelines.
